@@ -1,0 +1,15 @@
+{
+  "name": "nano-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js supply-chain, package.json, and lockfile security auditor",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["security", "audit", "supply-chain", "zero-dependency", "nodejs"],
+  "license": "MIT"
+}
