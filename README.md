@@ -1,15 +1,15 @@
 # nano-audit
 
-[![CI](https://github.com)](https://github.com)
+[![CI](https://github.com/gologerke-lgtm/nano-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gologerke-lgtm/nano-audit/actions/workflows/ci.yml)
 
-**Zero-dependency Node.js supply-chain, \`package.json\`, and lockfile security auditor.**
+**Zero-dependency Node.js supply-chain, `package.json`, and lockfile security auditor.**
 
-Part of the zero-dependency **[nano-ops-cli](https://github.com)** DevSecOps ecosystem.
+Part of the zero-dependency **[nano-ops-cli](https://github.com/gologerke-lgtm/nano-ops-cli)** DevSecOps ecosystem.
 
 ## Installation
 
 ~~~bash
-git clone https://github.com
+git clone https://github.com/gologerke-lgtm/nano-audit.git
 cd nano-audit
 npm link
 ~~~
@@ -25,7 +25,7 @@ console.log(report.passed, report.score, report.findings);
 
 ## Key Exports
 
-* \`auditPackage\`
+* `auditPackage`
 
 ## Testing
 
